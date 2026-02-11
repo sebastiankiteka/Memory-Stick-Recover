@@ -1,0 +1,7 @@
+PySide6>=6.6.0
+Pillow>=10.0.0
+psutil>=5.9.0
+pyinstaller>=6.0.0
+
+# Optional (Windows only - for full hidden file detection):
+# pywin32>=306
